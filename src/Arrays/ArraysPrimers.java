@@ -2,11 +2,13 @@ package Arrays;
 
 public class ArraysPrimers {
     static void main(String[] args) {
+        int[] primers= arraysPrimers(10);
+        ExemplesArrays.ImprimirArray2(primers);
 
     }
     public static int[] arraysPrimers(int q){
         int[]array =new int[q];
-        int n =2;
+        int n = 2;
         int trobats = 0;
         while(trobats<q){
             while (!esPrimer(n)){
@@ -14,6 +16,7 @@ public class ArraysPrimers {
             }
             array[trobats]=n;
             trobats++;
+            n++;
         }
         return array;
     }
