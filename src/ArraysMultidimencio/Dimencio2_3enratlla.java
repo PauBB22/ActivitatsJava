@@ -1,6 +1,4 @@
-package ArraysMultidimencio.tresenratlla;
-
-import ArraysMultidimencio.Dimencio2D;
+package ArraysMultidimencio;
 
 public class Dimencio2_3enratlla {
     static void main(String[] args) {
