@@ -1,4 +1,4 @@
-package Funcions_parametres;
+package funcions_parametres;
 
 public class SegonaFuncio_retrons {
     static void main(String[] args) {

@@ -1,4 +1,4 @@
-package Arrays;
+package arrays;
 //crear arrays
 public class FuncionsArrays {
     static void main(String[] args) {

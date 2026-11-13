@@ -1,4 +1,4 @@
-package Arrays;
+package arrays;
 public class ExemplesArrays {
     static void main(String[] args) {
         int[] edats = {16, 1, 5, 27};     //Array[]

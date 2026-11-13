@@ -1,4 +1,4 @@
-package Recursius;
+package recursius;
 
 import java.util.Scanner;
 

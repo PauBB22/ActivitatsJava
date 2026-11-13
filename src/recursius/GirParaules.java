@@ -1,4 +1,4 @@
-package Recursius;
+package recursius;
 
 public class GirParaules {
     static void main(String[] args) {

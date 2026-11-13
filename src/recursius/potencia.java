@@ -1,4 +1,4 @@
-package Recursius;
+package recursius;
 
 public class potencia {
     static void main(String[] args) {

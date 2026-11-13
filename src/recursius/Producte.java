@@ -1,4 +1,4 @@
-package Recursius;
+package recursius;
 
 public class Producte {
     static void main(String[] args) {

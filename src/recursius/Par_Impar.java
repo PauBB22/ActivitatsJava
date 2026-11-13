@@ -1,4 +1,4 @@
-package Recursius;
+package recursius;
 public class Par_Impar {
     static void main(String[] args) {
         System.out.printf("%d és par? %b.%n", 0,par (0));

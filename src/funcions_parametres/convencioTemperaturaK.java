@@ -1,4 +1,4 @@
-package Funcions_parametres;
+package funcions_parametres;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package ArraysMultidimencio;
+package arraysMultidimencio;
 
 public class Dimencio2D2 {
     static void main(String[] args) {

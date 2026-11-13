@@ -1,4 +1,4 @@
-package Funcions_parametres;
+package funcions_parametres;
 
 public class PrimeraFuncio {
     static void main(String[] args) {

@@ -1,4 +1,4 @@
-package Recursius;
+package recursius;
 
 public class boom {
     static void main(String[] args) {

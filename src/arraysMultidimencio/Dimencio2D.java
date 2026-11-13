@@ -1,4 +1,4 @@
-package ArraysMultidimencio;
+package arraysMultidimencio;
 
 public class Dimencio2D {
 
