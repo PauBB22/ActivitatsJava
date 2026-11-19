@@ -103,9 +103,7 @@ public class RepasJAVA {
 
             }
         }
-    //Cridades de funcions
-    FaCosa();
-    int valoRtorna = RetornaCosa();
+
 
     //11.Entrada de dades
         Scanner input = new Scanner(System.in);
@@ -123,15 +121,23 @@ public class RepasJAVA {
         System.out.printf("Missatge formatat amb %d", numSencer);
         System.out.printf("Missatge formatat amb %s", varStrnig);
         System.out.printf("Missatge formatat amb %f", numDecimals);
-        System.out.printf("Missatge formatat amb %s i %d",varStrnig , numSencer );
+        System.out.printf("Missatge formatat amb %s i %d %n",varStrnig , numSencer );
 
+    //10.Cridades de funcions
+        FaCosa();
+        int valoRtorna = RetornaCosa();
+        funcioAmbParametres(numSencer,'a');
+        funcioRecusiva1(10);
     }
 
     //10.Funcions (declaració,cridada,parametres)
     public static void FaCosa(){ }
     public static int RetornaCosa(){return 0;}
     public static void funcioAmbParametres(int param1, char param2){}
-    public static void Cridades(){}
+    public static void funcioRecusiva1(int pis){
+        if(pis==0){System.out.println("arribada");}//cas base
+        else{System.out.println("Baixanr un pis ");funcioRecusiva1(pis-1);  }
 
+    }
 
 }
