@@ -2,6 +2,8 @@ package tot1rTrimestre_Repas;
 
 import condicionals.Switch;
 
+import java.util.Scanner;
+
 public class RepasJAVA {
     static void main(String[] args) {
         //Assignatura perq el programa funcioni
@@ -15,6 +17,7 @@ public class RepasJAVA {
 
         //2.Declaració de Constants(final tipus NOM=valor;
         final int NUM_ALUMNES = 10;
+
         //3.Operacions aritmètiques(+,-,*,/,%)%=resta de la divisió
         edat = edat+1;
         pes = pes*2;
@@ -52,6 +55,17 @@ public class RepasJAVA {
         }while(y<10);
         for(int z=0; z<10;z++){ }
         for(int a=0, b=10; a<5 && b>5;a++,b--){ }
+            //instruccions de sortida de bloc(continue, break
+        //imprimeix;1.2.3.4. .6.7.8.9
+        for(int i =0 ;i<10;i++){
+            if (i == 5) {continue;}System.out.println(i);
+        }
+        //imprimeix;1.2.3.4.
+        for(int i =0 ;i<10;i++){
+            if (i == 5) {break;}System.out.println(i);
+        }
+
+
 
         //6.Operacions amb Strings
         nom="Paquita";
@@ -92,6 +106,24 @@ public class RepasJAVA {
     //Cridades de funcions
     FaCosa();
     int valoRtorna = RetornaCosa();
+
+    //11.Entrada de dades
+        Scanner input = new Scanner(System.in);
+        int numSencer =input.nextInt();
+        float numDecimals=input.nextFloat();
+        boolean varBoolean=input.nextBoolean();
+        String varStrnig= input.next();
+        String lineia=input.nextLine();
+        char varChar=input.next().charAt(0);
+    //12. Sorrida de dades
+        System.out.print("El meu nom és " + nom);
+        System.out.println("missatge amb saltde línia final.");
+        System.out.print("missatge amb saltde línia final.\n");
+        //printf utiliza simbols; %d,%f,%s,%c,%n,%t
+        System.out.printf("Missatge formatat amb %d", numSencer);
+        System.out.printf("Missatge formatat amb %s", varStrnig);
+        System.out.printf("Missatge formatat amb %f", numDecimals);
+        System.out.printf("Missatge formatat amb %s i %d",varStrnig , numSencer );
 
     }
 
