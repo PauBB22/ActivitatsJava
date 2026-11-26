@@ -73,6 +73,9 @@ public class TresEnRatlla {
 
     }
     public static RESULTAT comprovaResultat(VALOR[][] t){return RESULTAT.EN_JOC;}
-    public static TORN canviarTorn(TORN torn){return TORN.JUGADOR_A;}
-
+    public static TORN canviarTorn(TORN torn) {
+        if (torn == TORN.JUGADOR_A) {
+            return TORN.JUGADOR_B;}
+        else{return TORN.JUGADOR_A;}
+    }
 }
