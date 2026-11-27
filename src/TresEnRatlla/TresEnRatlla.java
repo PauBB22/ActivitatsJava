@@ -16,7 +16,12 @@ public class TresEnRatlla {
 
     static void main(String[] args) {
         Scanner input =new Scanner(System.in);
-
+        String[] Noms= new String[2];
+        for( int i=0; i< Noms.length; i++){
+            System.out.println("Noms 1r" +(i+1) + ":");
+            Noms[i] = input.next();
+        }
+            nom d= nom.asas;
         inicialitzaPartida();//no retorna res per això és un void
         mostrarTauler(tauler);//és un void
         while(!partidaAcabada()){
@@ -78,4 +83,6 @@ public class TresEnRatlla {
             return TORN.JUGADOR_B;}
         else{return TORN.JUGADOR_A;}
     }
+    public enum nom{ asas}
+
 }
